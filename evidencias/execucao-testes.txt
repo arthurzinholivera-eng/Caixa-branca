@@ -1,0 +1,12 @@
+[PASSOU] CT01 - consultarQuantidade existente | valor=15
+[PASSOU] CT02 - consultarQuantidade inexistente | valor=0
+[PASSOU] CT04a - consultarQuantidade vazio | valor=0
+[PASSOU] CT04b - consultarQuantidade nulo | valor=0
+[PASSOU] CT06 - registrarSaida válida | valor=true
+[PASSOU] CT06 - ultimaMovimentacao atualizada | valor=P01
+[PASSOU] CT07 - registrarSaida limite exato | valor=true
+[PASSOU] CT08 - registrarSaida saldo insuficiente | valor=false
+[PASSOU] CT09 - registrarSaida quantidade negativa rejeitada | valor=false
+[PASSOU] CT09b - registrarSaida quantidade zero rejeitada | valor=false
+[PASSOU] CT03 - arquivo ausente retorna 0 com log | valor=0
+TODOS OS TESTES REPETÍVEIS PASSARAM.

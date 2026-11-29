@@ -1,0 +1,23 @@
+@startuml
+title Grafo de Fluxo de Controle - registrarSaida(String codigo, int quantidade) [N=8, E=10, P=1, V(G)=4]
+start
+:N1: disponivel = consultarQuantidade(codigo);
+if (quantidade <= disponivel? [a2/a3]) then (sim [a2])
+  :N3: abrir FileWriter("movimentacoes.txt", true);
+  if (IOException ao abrir/escrever? [a5/a7]) then (sim)
+    :N6: catch IOException (falha ignorada);
+    :N7: return false;
+    :N8: fim;
+    stop
+  else (não [a4/a6])
+    :N4: escrita.write(codigo + ";" + quantidade + "\n");
+    :N5: ultimaMovimentacao = codigo; return true;
+    :N8: fim;
+    stop
+  endif
+else (não [a3])
+  :N7: return false;
+  :N8: fim;
+  stop
+endif
+@enduml

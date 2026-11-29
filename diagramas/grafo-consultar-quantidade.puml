@@ -1,0 +1,34 @@
+@startuml
+title Grafo de Fluxo de Controle - consultarQuantidade(String codigo) [N=10, E=13, P=1, V(G)=5]
+start
+:N1: quantidade = 0; abrir estoque.csv;
+if (IOException ao abrir? [e2]) then (sim)
+  :N7: catch IOException (ignorado);
+  :N8: pós try/catch;
+  :N9: return quantidade;
+  stop
+else (não [e1])
+  :N2: while ((linha = leitor.readLine()) != null);
+  while (linha != null? [e3/e4]) is (sim [e3])
+    if (IOException em readLine? [e5]) then (sim)
+      :N7: catch IOException (ignorado);
+      :N8: pós try/catch;
+      :N9: return quantidade;
+      stop
+    else (não [e6])
+      :N3: colunas = linha.split(";");
+      if (colunas[0].equals(codigo)? [e7/e8]) then (sim [e7])
+        :N4: quantidade = Integer.parseInt(colunas[1]);
+        :N5: break [e9 -> e10];
+        :N8: pós try/catch;
+        :N9: return quantidade;
+        stop
+      else (não [e8])
+      endif
+    endif
+  endwhile (não [e4])
+  :N8: pós try/catch;
+  :N9: return quantidade;
+  stop
+endif
+@enduml
