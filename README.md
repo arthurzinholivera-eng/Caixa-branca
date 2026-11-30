@@ -51,3 +51,4 @@ Os casos de teste cobrem cenários normais, limites, entradas inválidas e condi
 A análise estrutural e a refatoração tornaram o componente mais seguro, rastreável e testável sem alterar os contratos essenciais da classe.
 - Material da disciplina de Teste de Software / Análise Caixa Branca.
 - Documentação oficial Java SE (`java.io`, `java.nio.charset.StandardCharsets`).
+- SOMMERVILLE, I. Engenharia de Software. 10ª ed. Pearson, 2019.
