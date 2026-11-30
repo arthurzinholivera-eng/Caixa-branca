@@ -1,5 +1,8 @@
 # Atividade de Teste Caixa Branca — Cenário 2 (Estoque por Arquivo CSV)
 
+Nome Aluno: Arthur Santos de Oliveira RA: 250786
+Professor: Daniel Ohata
+
 ## 1. Introdução e Identificação do Cenário
 Este relatório técnico apresenta a análise estática, a modelagem de fluxo de controle, o cálculo de complexidade ciclomática, o planejamento/execução de testes e a comparação entre o código legado (`original/EstoqueArquivo.java`) e a versão refatorada (`revisado/EstoqueArquivo.java`) referente ao **Cenário 2 — Estoque por arquivo CSV**.
 
