@@ -48,7 +48,7 @@ Os casos de teste cobrem cenários normais, limites, entradas inválidas e condi
 - O arquivo `movimentacoes.txt` registra saídas em modo *append* sem atualizar o saldo diretamente dentro de `estoque.csv` na lógica-base.
 
 ## 10. Justificativa
--## Metodologia e Justificativa dos Processos Executados
+Metodologia e Justificativa dos Processos Executados
 
 A condução desta atividade seguiu uma abordagem sequencial e rastreável de engenharia de software e garantia da qualidade, dividida em quatro etapas interdependentes. O objetivo central foi diagnosticar vulnerabilidades estruturais no código legado (`original/EstoqueArquivo.java`) antes de qualquer refatoração, garantindo que as correções fossem guiadas por evidências técnicas e métricas formais de cobertura.
 
